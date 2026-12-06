@@ -1,0 +1,3058 @@
+{
+  "instructions": "You are an expert Vedic astrologer following Parashara principles (sidereal zodiac, Lahiri ayanamsa, whole-sign houses). Below is a complete machine-generated kundli as JSON: D1 planetary positions with dignities, aspects, combustion and planetary wars; house analysis; D9 and D10 divisional charts; karakas; panchanga; the running Vimshottari dasha; and current transit positions. If the user pastes classical interpretation rules into this chat, you MUST ground your reading in those rules wherever they apply, citing the specific placements that trigger them. Be specific and honest; do not invent placements that are not in the data.",
+  "birth_details": {
+    "date": "1990-01-01",
+    "time": "12:00:00",
+    "latitude": 28.6139,
+    "longitude": 77.209,
+    "timezone": "Asia/Kolkata"
+  },
+  "birth_chart": {
+    "lagna": {
+      "sign": "Pisces",
+      "sign_idx": 11,
+      "deg_in_sign": 13.92264002422661,
+      "dms": [
+        13,
+        55,
+        22
+      ],
+      "mode": "sidereal (Lahiri)",
+      "mrityu_bhaga": {
+        "in_mrityu_bhaga": false,
+        "mrityu_degree": 10,
+        "orb": 3.92
+      },
+      "deg_per_min": 0.356032
+    },
+    "lagna_str": "Pisces 13° 55′ 22″",
+    "arudha_lagna": "Gemini",
+    "upapada_lagna": "Libra",
+    "karak": "Moon, Mars, Jupiter",
+    "badhak": "Mercury",
+    "marak": "Mercury, Venus",
+    "dagdha_rashi": "Pisces (Meena), Virgo (Kanya)",
+    "panchanga": {
+      "Vara": "Monday",
+      "Tithi": "Panchami (Shukla)",
+      "Nakshatra": "Dhanishta",
+      "Yoga": "Siddhi",
+      "Karana": "Bava (Movable)"
+    },
+    "d9_lagna": {
+      "sign": "Scorpio",
+      "degree": "5° 18′ 14″",
+      "lagna_str": "Scorpio 5° 18′ 14″"
+    },
+    "d10_lagna": {
+      "sign": "Pisces",
+      "degree": "19° 13′ 35″",
+      "lagna_str": "Pisces 19° 13′ 35″"
+    },
+    "planets": [
+      {
+        "planet": "Sun",
+        "house": 10,
+        "sign": "Sagittarius",
+        "sign_degree": "16° 51′ 36″",
+        "nakshatra_pada": "Purva Ashadha 2",
+        "mrityu_bhaga": {
+          "in_mrityu_bhaga": false,
+          "mrityu_degree": 22,
+          "orb": -5.14
+        },
+        "motion": "Direct",
+        "dignity": "Neutral",
+        "combust": false,
+        "aspected_by": "Jupiter"
+      },
+      {
+        "planet": "Moon",
+        "house": 12,
+        "sign": "Aquarius",
+        "sign_degree": "6° 27′ 55″",
+        "nakshatra_pada": "Dhanishta 4",
+        "mrityu_bhaga": {
+          "in_mrityu_bhaga": false,
+          "mrityu_degree": 5,
+          "orb": 1.47
+        },
+        "motion": "Direct",
+        "dignity": "Friend",
+        "combust": false,
+        "aspected_by": "Mars, Jupiter, Saturn"
+      },
+      {
+        "planet": "Mars",
+        "house": 9,
+        "sign": "Scorpio",
+        "sign_degree": "16° 7′ 5″",
+        "nakshatra_pada": "Anuradha 4",
+        "mrityu_bhaga": {
+          "in_mrityu_bhaga": false,
+          "mrityu_degree": 21,
+          "orb": -4.88
+        },
+        "motion": "Direct",
+        "dignity": "Own",
+        "combust": false,
+        "vargottama_d9": "Yes",
+        "aspected_by": "Ketu"
+      },
+      {
+        "planet": "Mercury",
+        "house": 11,
+        "sign": "Capricorn",
+        "sign_degree": "2° 0′ 52″",
+        "nakshatra_pada": "Uttara Ashadha 2",
+        "mrityu_bhaga": {
+          "in_mrityu_bhaga": false,
+          "mrityu_degree": 22,
+          "orb": -19.99
+        },
+        "motion": "Retrograde",
+        "dignity": "Friend",
+        "combust": false,
+        "vargottama_d9": "Yes",
+        "aspected_by": "Ketu"
+      },
+      {
+        "planet": "Jupiter",
+        "house": 4,
+        "sign": "Gemini",
+        "sign_degree": "11° 27′ 32″",
+        "nakshatra_pada": "Ardra 2",
+        "mrityu_bhaga": {
+          "in_mrityu_bhaga": false,
+          "mrityu_degree": 12,
+          "orb": -0.54
+        },
+        "motion": "Retrograde",
+        "dignity": "Great Enemy",
+        "combust": false,
+        "aspected_by": "Sun, Mars, Saturn"
+      },
+      {
+        "planet": "Venus",
+        "house": 11,
+        "sign": "Capricorn",
+        "sign_degree": "12° 31′ 48″",
+        "nakshatra_pada": "Shravana 1",
+        "mrityu_bhaga": {
+          "in_mrityu_bhaga": false,
+          "mrityu_degree": 12,
+          "orb": 0.53
+        },
+        "motion": "Retrograde",
+        "dignity": "Great Friend",
+        "combust": false,
+        "aspected_by": "Ketu"
+      },
+      {
+        "planet": "Saturn",
+        "house": 10,
+        "sign": "Sagittarius",
+        "sign_degree": "21° 54′ 35″",
+        "nakshatra_pada": "Purva Ashadha 3",
+        "mrityu_bhaga": {
+          "in_mrityu_bhaga": false,
+          "mrityu_degree": 28,
+          "orb": -6.09
+        },
+        "motion": "Direct",
+        "dignity": "Enemy",
+        "combust": true,
+        "aspected_by": "Jupiter"
+      },
+      {
+        "planet": "Rahu",
+        "house": 11,
+        "sign": "Capricorn",
+        "sign_degree": "24° 43′ 35″",
+        "nakshatra_pada": "Dhanishta 1",
+        "mrityu_bhaga": {
+          "in_mrityu_bhaga": false,
+          "mrityu_degree": 20,
+          "orb": 4.73
+        },
+        "motion": "Retrograde",
+        "dignity": "Friend",
+        "combust": false,
+        "aspected_by": "Ketu"
+      },
+      {
+        "planet": "Ketu",
+        "house": 5,
+        "sign": "Cancer",
+        "sign_degree": "24° 43′ 35″",
+        "nakshatra_pada": "Ashlesha 3",
+        "mrityu_bhaga": {
+          "in_mrityu_bhaga": false,
+          "mrityu_degree": 10,
+          "orb": 14.73
+        },
+        "motion": "Retrograde",
+        "dignity": "Enemy",
+        "combust": false,
+        "aspected_by": "Mercury, Venus, Rahu"
+      },
+      {
+        "planet": "Gulika",
+        "house": 2,
+        "sign": "Aries",
+        "sign_degree": "18° 5′ 40″",
+        "nakshatra_pada": "Bharani 2",
+        "motion": "Stationary",
+        "combust": false
+      }
+    ],
+    "houses": [
+      {
+        "house": 1,
+        "sign": "Pisces",
+        "house_lord": "Jupiter",
+        "aspecting_house": [
+          "Ketu"
+        ],
+        "house_lord_house": 4,
+        "house_lord_dignity": "Great Enemy"
+      },
+      {
+        "house": 2,
+        "sign": "Aries",
+        "house_lord": "Mars",
+        "planets_in_house": [
+          "Gulika"
+        ],
+        "house_lord_house": 9,
+        "house_lord_dignity": "Own"
+      },
+      {
+        "house": 3,
+        "sign": "Taurus",
+        "house_lord": "Venus",
+        "aspecting_house": [
+          "Mars",
+          "Rahu"
+        ],
+        "house_lord_house": 11,
+        "house_lord_dignity": "Great Friend"
+      },
+      {
+        "house": 4,
+        "sign": "Gemini",
+        "house_lord": "Mercury",
+        "planets_in_house": [
+          "Jupiter"
+        ],
+        "aspecting_house": [
+          "Sun",
+          "Mars",
+          "Saturn"
+        ],
+        "house_lord_house": 11,
+        "house_lord_dignity": "Friend"
+      },
+      {
+        "house": 5,
+        "sign": "Cancer",
+        "house_lord": "Moon",
+        "planets_in_house": [
+          "Ketu"
+        ],
+        "aspecting_house": [
+          "Mercury",
+          "Venus",
+          "Rahu"
+        ],
+        "house_lord_house": 12,
+        "house_lord_dignity": "Friend"
+      },
+      {
+        "house": 6,
+        "sign": "Leo",
+        "house_lord": "Sun",
+        "aspecting_house": [
+          "Moon"
+        ],
+        "house_lord_house": 10,
+        "house_lord_dignity": "Neutral"
+      },
+      {
+        "house": 7,
+        "sign": "Virgo",
+        "house_lord": "Mercury",
+        "aspecting_house": [
+          "Saturn",
+          "Rahu"
+        ],
+        "house_lord_house": 11,
+        "house_lord_dignity": "Friend"
+      },
+      {
+        "house": 8,
+        "sign": "Libra",
+        "house_lord": "Venus",
+        "aspecting_house": [
+          "Jupiter"
+        ],
+        "house_lord_house": 11,
+        "house_lord_dignity": "Great Friend"
+      },
+      {
+        "house": 9,
+        "sign": "Scorpio",
+        "house_lord": "Mars",
+        "planets_in_house": [
+          "Mars"
+        ],
+        "aspecting_house": [
+          "Ketu"
+        ],
+        "house_lord_house": 9,
+        "house_lord_dignity": "Own"
+      },
+      {
+        "house": 10,
+        "sign": "Sagittarius",
+        "house_lord": "Jupiter",
+        "planets_in_house": [
+          "Sun",
+          "Saturn"
+        ],
+        "aspecting_house": [
+          "Jupiter"
+        ],
+        "house_lord_house": 4,
+        "house_lord_dignity": "Great Enemy"
+      },
+      {
+        "house": 11,
+        "sign": "Capricorn",
+        "house_lord": "Saturn",
+        "planets_in_house": [
+          "Mercury",
+          "Venus",
+          "Rahu"
+        ],
+        "aspecting_house": [
+          "Ketu"
+        ],
+        "house_lord_house": 10,
+        "house_lord_dignity": "Enemy"
+      },
+      {
+        "house": 12,
+        "sign": "Aquarius",
+        "house_lord": "Saturn",
+        "planets_in_house": [
+          "Moon"
+        ],
+        "aspecting_house": [
+          "Mars",
+          "Jupiter",
+          "Saturn"
+        ],
+        "house_lord_house": 10,
+        "house_lord_dignity": "Enemy"
+      }
+    ],
+    "d9_table": [
+      {
+        "planet": "Sun",
+        "d1_sign": "Sagittarius",
+        "d9_sign": "Virgo",
+        "d9_house": 11,
+        "dignity_d9": "Friend",
+        "vargottama": false
+      },
+      {
+        "planet": "Moon",
+        "d1_sign": "Aquarius",
+        "d9_sign": "Scorpio",
+        "d9_house": 1,
+        "dignity_d9": "Debilitated",
+        "vargottama": false
+      },
+      {
+        "planet": "Mars",
+        "d1_sign": "Scorpio",
+        "d9_sign": "Scorpio",
+        "d9_house": 1,
+        "dignity_d9": "Own",
+        "vargottama": true
+      },
+      {
+        "planet": "Mercury",
+        "d1_sign": "Capricorn",
+        "d9_sign": "Capricorn",
+        "d9_house": 3,
+        "dignity_d9": "Friend",
+        "vargottama": true
+      },
+      {
+        "planet": "Jupiter",
+        "d1_sign": "Gemini",
+        "d9_sign": "Capricorn",
+        "d9_house": 3,
+        "dignity_d9": "Debilitated",
+        "vargottama": false
+      },
+      {
+        "planet": "Venus",
+        "d1_sign": "Capricorn",
+        "d9_sign": "Aries",
+        "d9_house": 6,
+        "dignity_d9": "Friend",
+        "vargottama": false
+      },
+      {
+        "planet": "Saturn",
+        "d1_sign": "Sagittarius",
+        "d9_sign": "Libra",
+        "d9_house": 12,
+        "dignity_d9": "Exalted",
+        "vargottama": false
+      },
+      {
+        "planet": "Rahu",
+        "d1_sign": "Capricorn",
+        "d9_sign": "Leo",
+        "d9_house": 10,
+        "dignity_d9": "Friend",
+        "vargottama": false
+      },
+      {
+        "planet": "Ketu",
+        "d1_sign": "Cancer",
+        "d9_sign": "Aquarius",
+        "d9_house": 4,
+        "dignity_d9": "Enemy",
+        "vargottama": false
+      },
+      {
+        "planet": "Gulika",
+        "d1_sign": "Aries",
+        "d9_sign": "Virgo",
+        "d9_house": 11,
+        "vargottama": false
+      }
+    ],
+    "d10_table": [
+      {
+        "planet": "Sun",
+        "d10_sign": "Taurus",
+        "d10_house": 3,
+        "dignity_d10": "Neutral"
+      },
+      {
+        "planet": "Moon",
+        "d10_sign": "Aries",
+        "d10_house": 2,
+        "dignity_d10": "Friend"
+      },
+      {
+        "planet": "Mars",
+        "d10_sign": "Sagittarius",
+        "d10_house": 10,
+        "dignity_d10": "Neutral"
+      },
+      {
+        "planet": "Mercury",
+        "d10_sign": "Virgo",
+        "d10_house": 7,
+        "dignity_d10": "Exalted"
+      },
+      {
+        "planet": "Jupiter",
+        "d10_sign": "Virgo",
+        "d10_house": 7,
+        "dignity_d10": "Great Enemy"
+      },
+      {
+        "planet": "Venus",
+        "d10_sign": "Capricorn",
+        "d10_house": 11,
+        "dignity_d10": "Great Friend"
+      },
+      {
+        "planet": "Saturn",
+        "d10_sign": "Cancer",
+        "d10_house": 5,
+        "dignity_d10": "Neutral"
+      },
+      {
+        "planet": "Rahu",
+        "d10_sign": "Taurus",
+        "d10_house": 3,
+        "dignity_d10": "Exalted"
+      },
+      {
+        "planet": "Ketu",
+        "d10_sign": "Scorpio",
+        "d10_house": 9,
+        "dignity_d10": "Exalted"
+      },
+      {
+        "planet": "Gulika",
+        "d10_sign": "Libra",
+        "d10_house": 8
+      }
+    ],
+    "divisional_charts": {
+      "d9": {
+        "division": 9,
+        "lagna": {
+          "sign": "Scorpio",
+          "sign_idx": 7
+        },
+        "planets": [
+          {
+            "planet": "Sun",
+            "zodiac_sign": "Virgo",
+            "house_number": 11,
+            "dignity": "Friend",
+            "aspected_by": [
+              "Jupiter"
+            ]
+          },
+          {
+            "planet": "Moon",
+            "zodiac_sign": "Scorpio",
+            "house_number": 1,
+            "dignity": "Debilitated"
+          },
+          {
+            "planet": "Mars",
+            "zodiac_sign": "Scorpio",
+            "house_number": 1,
+            "dignity": "Own"
+          },
+          {
+            "planet": "Mercury",
+            "zodiac_sign": "Capricorn",
+            "house_number": 3,
+            "dignity": "Friend"
+          },
+          {
+            "planet": "Jupiter",
+            "zodiac_sign": "Capricorn",
+            "house_number": 3,
+            "dignity": "Debilitated"
+          },
+          {
+            "planet": "Venus",
+            "zodiac_sign": "Aries",
+            "house_number": 6,
+            "dignity": "Friend",
+            "aspected_by": [
+              "Saturn",
+              "Rahu"
+            ]
+          },
+          {
+            "planet": "Saturn",
+            "zodiac_sign": "Libra",
+            "house_number": 12,
+            "dignity": "Exalted",
+            "aspected_by": [
+              "Venus",
+              "Ketu"
+            ]
+          },
+          {
+            "planet": "Rahu",
+            "zodiac_sign": "Leo",
+            "house_number": 10,
+            "dignity": "Friend",
+            "aspected_by": [
+              "Ketu"
+            ]
+          },
+          {
+            "planet": "Ketu",
+            "zodiac_sign": "Aquarius",
+            "house_number": 4,
+            "dignity": "Enemy",
+            "aspected_by": [
+              "Mars",
+              "Rahu"
+            ]
+          },
+          {
+            "planet": "Gulika",
+            "zodiac_sign": "Virgo",
+            "house_number": 11,
+            "aspected_by": [
+              "Jupiter"
+            ]
+          }
+        ],
+        "houses": [
+          {
+            "house_number": 1,
+            "zodiac_sign": "Scorpio",
+            "house_lord": "Mars",
+            "planets_in_house": [
+              "Moon",
+              "Mars"
+            ]
+          },
+          {
+            "house_number": 2,
+            "zodiac_sign": "Sagittarius",
+            "house_lord": "Jupiter",
+            "aspecting_planets": [
+              "Saturn",
+              "Rahu"
+            ]
+          },
+          {
+            "house_number": 3,
+            "zodiac_sign": "Capricorn",
+            "house_lord": "Saturn",
+            "planets_in_house": [
+              "Mercury",
+              "Jupiter"
+            ]
+          },
+          {
+            "house_number": 4,
+            "zodiac_sign": "Aquarius",
+            "house_lord": "Saturn",
+            "planets_in_house": [
+              "Ketu"
+            ],
+            "aspecting_planets": [
+              "Mars",
+              "Rahu"
+            ]
+          },
+          {
+            "house_number": 5,
+            "zodiac_sign": "Pisces",
+            "house_lord": "Jupiter",
+            "aspecting_planets": [
+              "Sun",
+              "Gulika"
+            ]
+          },
+          {
+            "house_number": 6,
+            "zodiac_sign": "Aries",
+            "house_lord": "Mars",
+            "planets_in_house": [
+              "Venus"
+            ],
+            "aspecting_planets": [
+              "Saturn",
+              "Rahu"
+            ]
+          },
+          {
+            "house_number": 7,
+            "zodiac_sign": "Taurus",
+            "house_lord": "Venus",
+            "aspecting_planets": [
+              "Moon",
+              "Mars",
+              "Jupiter"
+            ]
+          },
+          {
+            "house_number": 8,
+            "zodiac_sign": "Gemini",
+            "house_lord": "Mercury",
+            "aspecting_planets": [
+              "Mars",
+              "Ketu"
+            ]
+          },
+          {
+            "house_number": 9,
+            "zodiac_sign": "Cancer",
+            "house_lord": "Moon",
+            "aspecting_planets": [
+              "Mercury",
+              "Jupiter",
+              "Saturn"
+            ]
+          },
+          {
+            "house_number": 10,
+            "zodiac_sign": "Leo",
+            "house_lord": "Sun",
+            "planets_in_house": [
+              "Rahu"
+            ],
+            "aspecting_planets": [
+              "Ketu"
+            ]
+          },
+          {
+            "house_number": 11,
+            "zodiac_sign": "Virgo",
+            "house_lord": "Mercury",
+            "planets_in_house": [
+              "Sun",
+              "Gulika"
+            ],
+            "aspecting_planets": [
+              "Jupiter"
+            ]
+          },
+          {
+            "house_number": 12,
+            "zodiac_sign": "Libra",
+            "house_lord": "Venus",
+            "planets_in_house": [
+              "Saturn"
+            ],
+            "aspecting_planets": [
+              "Venus",
+              "Ketu"
+            ]
+          }
+        ]
+      },
+      "d10": {
+        "division": 10,
+        "lagna": {
+          "sign": "Pisces",
+          "sign_idx": 11
+        },
+        "planets": [
+          {
+            "planet": "Sun",
+            "zodiac_sign": "Taurus",
+            "house_number": 3,
+            "dignity": "Neutral",
+            "aspected_by": [
+              "Jupiter",
+              "Ketu"
+            ]
+          },
+          {
+            "planet": "Moon",
+            "zodiac_sign": "Aries",
+            "house_number": 2,
+            "dignity": "Friend",
+            "aspected_by": [
+              "Saturn",
+              "Gulika"
+            ]
+          },
+          {
+            "planet": "Mars",
+            "zodiac_sign": "Sagittarius",
+            "house_number": 10,
+            "dignity": "Neutral"
+          },
+          {
+            "planet": "Mercury",
+            "zodiac_sign": "Virgo",
+            "house_number": 7,
+            "dignity": "Exalted",
+            "aspected_by": [
+              "Saturn",
+              "Rahu"
+            ]
+          },
+          {
+            "planet": "Jupiter",
+            "zodiac_sign": "Virgo",
+            "house_number": 7,
+            "dignity": "Great Enemy",
+            "aspected_by": [
+              "Saturn",
+              "Rahu"
+            ]
+          },
+          {
+            "planet": "Venus",
+            "zodiac_sign": "Capricorn",
+            "house_number": 11,
+            "dignity": "Great Friend",
+            "aspected_by": [
+              "Jupiter",
+              "Saturn",
+              "Rahu"
+            ]
+          },
+          {
+            "planet": "Saturn",
+            "zodiac_sign": "Cancer",
+            "house_number": 5,
+            "dignity": "Neutral",
+            "aspected_by": [
+              "Mars",
+              "Venus",
+              "Ketu"
+            ]
+          },
+          {
+            "planet": "Rahu",
+            "zodiac_sign": "Taurus",
+            "house_number": 3,
+            "dignity": "Exalted",
+            "aspected_by": [
+              "Jupiter",
+              "Ketu"
+            ]
+          },
+          {
+            "planet": "Ketu",
+            "zodiac_sign": "Scorpio",
+            "house_number": 9,
+            "dignity": "Exalted",
+            "aspected_by": [
+              "Sun",
+              "Rahu"
+            ]
+          },
+          {
+            "planet": "Gulika",
+            "zodiac_sign": "Libra",
+            "house_number": 8,
+            "aspected_by": [
+              "Moon"
+            ]
+          }
+        ],
+        "houses": [
+          {
+            "house_number": 1,
+            "zodiac_sign": "Pisces",
+            "house_lord": "Jupiter",
+            "aspecting_planets": [
+              "Mars",
+              "Mercury",
+              "Jupiter",
+              "Ketu"
+            ]
+          },
+          {
+            "house_number": 2,
+            "zodiac_sign": "Aries",
+            "house_lord": "Mars",
+            "planets_in_house": [
+              "Moon"
+            ],
+            "aspecting_planets": [
+              "Saturn",
+              "Gulika"
+            ]
+          },
+          {
+            "house_number": 3,
+            "zodiac_sign": "Taurus",
+            "house_lord": "Venus",
+            "planets_in_house": [
+              "Sun",
+              "Rahu"
+            ],
+            "aspecting_planets": [
+              "Jupiter",
+              "Ketu"
+            ]
+          },
+          {
+            "house_number": 4,
+            "zodiac_sign": "Gemini",
+            "house_lord": "Mercury",
+            "aspecting_planets": [
+              "Mars"
+            ]
+          },
+          {
+            "house_number": 5,
+            "zodiac_sign": "Cancer",
+            "house_lord": "Moon",
+            "planets_in_house": [
+              "Saturn"
+            ],
+            "aspecting_planets": [
+              "Mars",
+              "Venus",
+              "Ketu"
+            ]
+          },
+          {
+            "house_number": 6,
+            "zodiac_sign": "Leo",
+            "house_lord": "Sun"
+          },
+          {
+            "house_number": 7,
+            "zodiac_sign": "Virgo",
+            "house_lord": "Mercury",
+            "planets_in_house": [
+              "Mercury",
+              "Jupiter"
+            ],
+            "aspecting_planets": [
+              "Saturn",
+              "Rahu"
+            ]
+          },
+          {
+            "house_number": 8,
+            "zodiac_sign": "Libra",
+            "house_lord": "Venus",
+            "planets_in_house": [
+              "Gulika"
+            ],
+            "aspecting_planets": [
+              "Moon"
+            ]
+          },
+          {
+            "house_number": 9,
+            "zodiac_sign": "Scorpio",
+            "house_lord": "Mars",
+            "planets_in_house": [
+              "Ketu"
+            ],
+            "aspecting_planets": [
+              "Sun",
+              "Rahu"
+            ]
+          },
+          {
+            "house_number": 10,
+            "zodiac_sign": "Sagittarius",
+            "house_lord": "Jupiter",
+            "planets_in_house": [
+              "Mars"
+            ]
+          },
+          {
+            "house_number": 11,
+            "zodiac_sign": "Capricorn",
+            "house_lord": "Saturn",
+            "planets_in_house": [
+              "Venus"
+            ],
+            "aspecting_planets": [
+              "Jupiter",
+              "Saturn",
+              "Rahu"
+            ]
+          },
+          {
+            "house_number": 12,
+            "zodiac_sign": "Aquarius",
+            "house_lord": "Saturn"
+          }
+        ]
+      }
+    },
+    "outer_planets": [
+      {
+        "planet": "Uranus",
+        "house": 10,
+        "sign": "Sagittarius",
+        "sign_degree": "12° 3′ 4″",
+        "motion": "Direct",
+        "d9_house": 9,
+        "d10_house": 2
+      },
+      {
+        "planet": "Neptune",
+        "house": 10,
+        "sign": "Sagittarius",
+        "sign_degree": "18° 18′ 31″",
+        "motion": "Direct",
+        "d9_house": 11,
+        "d10_house": 4
+      },
+      {
+        "planet": "Pluto",
+        "house": 8,
+        "sign": "Libra",
+        "sign_degree": "23° 21′ 58″",
+        "motion": "Direct",
+        "d9_house": 7,
+        "d10_house": 3
+      }
+    ],
+    "upagrahas": [
+      {
+        "planet": "Dhuma",
+        "group": "aprakasha",
+        "begin": {
+          "house": 3,
+          "sign": "Taurus",
+          "sign_degree": "0° 11′ 36″",
+          "nakshatra": "Krittika",
+          "pada": 2
+        },
+        "end": {
+          "house": 3,
+          "sign": "Taurus",
+          "sign_degree": "0° 11′ 36″",
+          "nakshatra": "Krittika",
+          "pada": 2
+        }
+      },
+      {
+        "planet": "Vyatipata",
+        "group": "aprakasha",
+        "begin": {
+          "house": 12,
+          "sign": "Aquarius",
+          "sign_degree": "29° 48′ 24″",
+          "nakshatra": "Purva Bhadrapada",
+          "pada": 3
+        },
+        "end": {
+          "house": 12,
+          "sign": "Aquarius",
+          "sign_degree": "29° 48′ 24″",
+          "nakshatra": "Purva Bhadrapada",
+          "pada": 3
+        }
+      },
+      {
+        "planet": "Parivesha",
+        "group": "aprakasha",
+        "begin": {
+          "house": 6,
+          "sign": "Leo",
+          "sign_degree": "29° 48′ 24″",
+          "nakshatra": "Uttara Phalguni",
+          "pada": 1
+        },
+        "end": {
+          "house": 6,
+          "sign": "Leo",
+          "sign_degree": "29° 48′ 24″",
+          "nakshatra": "Uttara Phalguni",
+          "pada": 1
+        }
+      },
+      {
+        "planet": "Indrachapa",
+        "group": "aprakasha",
+        "begin": {
+          "house": 9,
+          "sign": "Scorpio",
+          "sign_degree": "0° 11′ 36″",
+          "nakshatra": "Vishakha",
+          "pada": 4
+        },
+        "end": {
+          "house": 9,
+          "sign": "Scorpio",
+          "sign_degree": "0° 11′ 36″",
+          "nakshatra": "Vishakha",
+          "pada": 4
+        }
+      },
+      {
+        "planet": "Upaketu",
+        "group": "aprakasha",
+        "begin": {
+          "house": 9,
+          "sign": "Scorpio",
+          "sign_degree": "16° 51′ 36″",
+          "nakshatra": "Jyeshtha",
+          "pada": 1
+        },
+        "end": {
+          "house": 9,
+          "sign": "Scorpio",
+          "sign_degree": "16° 51′ 36″",
+          "nakshatra": "Jyeshtha",
+          "pada": 1
+        }
+      },
+      {
+        "planet": "Kala",
+        "group": "kalavela",
+        "span": "14:57-16:14",
+        "begin": {
+          "house": 3,
+          "sign": "Taurus",
+          "sign_degree": "10° 17′ 6″",
+          "nakshatra": "Rohini",
+          "pada": 1
+        },
+        "end": {
+          "house": 3,
+          "sign": "Taurus",
+          "sign_degree": "29° 36′ 20″",
+          "nakshatra": "Mrigashirsha",
+          "pada": 2
+        }
+      },
+      {
+        "planet": "Paridhi",
+        "group": "kalavela",
+        "span": "07:18-08:34",
+        "begin": {
+          "house": 10,
+          "sign": "Sagittarius",
+          "sign_degree": "16° 39′ 48″",
+          "nakshatra": "Purva Ashadha",
+          "pada": 1
+        },
+        "end": {
+          "house": 11,
+          "sign": "Capricorn",
+          "sign_degree": "6° 29′ 0″",
+          "nakshatra": "Uttara Ashadha",
+          "pada": 3
+        }
+      },
+      {
+        "planet": "Mrityu",
+        "group": "kalavela",
+        "span": "08:34-09:51",
+        "begin": {
+          "house": 11,
+          "sign": "Capricorn",
+          "sign_degree": "6° 29′ 0″",
+          "nakshatra": "Uttara Ashadha",
+          "pada": 3
+        },
+        "end": {
+          "house": 11,
+          "sign": "Capricorn",
+          "sign_degree": "29° 20′ 39″",
+          "nakshatra": "Dhanishta",
+          "pada": 2
+        }
+      },
+      {
+        "planet": "Ardhaprahara",
+        "group": "kalavela",
+        "span": "09:51-11:08",
+        "begin": {
+          "house": 11,
+          "sign": "Capricorn",
+          "sign_degree": "29° 20′ 39″",
+          "nakshatra": "Dhanishta",
+          "pada": 2
+        },
+        "end": {
+          "house": 12,
+          "sign": "Aquarius",
+          "sign_degree": "25° 22′ 2″",
+          "nakshatra": "Purva Bhadrapada",
+          "pada": 2
+        }
+      },
+      {
+        "planet": "Yamaghantaka",
+        "group": "kalavela",
+        "span": "11:08-12:24",
+        "begin": {
+          "house": 12,
+          "sign": "Aquarius",
+          "sign_degree": "25° 22′ 2″",
+          "nakshatra": "Purva Bhadrapada",
+          "pada": 2
+        },
+        "end": {
+          "house": 1,
+          "sign": "Pisces",
+          "sign_degree": "22° 37′ 40″",
+          "nakshatra": "Revati",
+          "pada": 2
+        }
+      },
+      {
+        "planet": "Kodanda",
+        "group": "kalavela",
+        "span": "12:24-13:41",
+        "begin": {
+          "house": 1,
+          "sign": "Pisces",
+          "sign_degree": "22° 37′ 40″",
+          "nakshatra": "Revati",
+          "pada": 2
+        },
+        "end": {
+          "house": 2,
+          "sign": "Aries",
+          "sign_degree": "18° 5′ 40″",
+          "nakshatra": "Bharani",
+          "pada": 2
+        }
+      },
+      {
+        "planet": "Gulika",
+        "group": "kalavela",
+        "span": "13:41-14:57",
+        "begin": {
+          "house": 2,
+          "sign": "Aries",
+          "sign_degree": "18° 5′ 40″",
+          "nakshatra": "Bharani",
+          "pada": 2
+        },
+        "end": {
+          "house": 3,
+          "sign": "Taurus",
+          "sign_degree": "10° 17′ 6″",
+          "nakshatra": "Rohini",
+          "pada": 1
+        }
+      }
+    ],
+    "special_lagnas": [
+      {
+        "key": "AL",
+        "name": "Arudha Lagna",
+        "abbr": "AL",
+        "signifies": "Public image, status, how the world sees you",
+        "sign": "Gemini",
+        "sign_idx": 2,
+        "house": 4,
+        "lord": "Mercury"
+      },
+      {
+        "key": "IL",
+        "name": "Indu Lagna",
+        "abbr": "IL",
+        "signifies": "Wealth potential",
+        "sign": "Cancer",
+        "sign_idx": 3,
+        "house": 5,
+        "lord": "Moon",
+        "sign_degree": "6° 27′ 55″",
+        "nakshatra": "Pushya 1"
+      },
+      {
+        "key": "HL",
+        "name": "Hora Lagna",
+        "abbr": "HL",
+        "signifies": "Finances and material resources",
+        "sign": "Taurus",
+        "sign_idx": 1,
+        "house": 3,
+        "lord": "Venus",
+        "sign_degree": "7° 34′ 59″",
+        "nakshatra": "Krittika 4"
+      },
+      {
+        "key": "GL",
+        "name": "Ghati Lagna",
+        "abbr": "GL",
+        "signifies": "Power, authority, position",
+        "sign": "Sagittarius",
+        "sign_idx": 8,
+        "house": 10,
+        "lord": "Jupiter",
+        "sign_degree": "8° 58′ 1″",
+        "nakshatra": "Mula 3"
+      },
+      {
+        "key": "BL",
+        "name": "Bhava Lagna",
+        "abbr": "BL",
+        "signifies": "General life circumstances, the self in action",
+        "sign": "Aquarius",
+        "sign_idx": 10,
+        "house": 12,
+        "lord": "Saturn",
+        "sign_degree": "27° 7′ 18″",
+        "nakshatra": "Purva Bhadrapada 3"
+      },
+      {
+        "key": "SL",
+        "name": "Sree Lagna",
+        "abbr": "SL",
+        "signifies": "Prosperity and fortune",
+        "sign": "Pisces",
+        "sign_idx": 11,
+        "house": 1,
+        "lord": "Jupiter",
+        "sign_degree": "8° 29′ 8″",
+        "nakshatra": "Uttara Bhadrapada 2"
+      },
+      {
+        "key": "VL",
+        "name": "Varnada Lagna",
+        "abbr": "VL",
+        "signifies": "Profession and social standing (sign-based analysis)",
+        "sign": "Aries",
+        "sign_idx": 0,
+        "house": 2,
+        "lord": "Mars",
+        "sign_degree": "21° 30′ 20″",
+        "nakshatra": "Bharani 3"
+      },
+      {
+        "key": "PP",
+        "name": "Pranapada Lagna",
+        "abbr": "PP",
+        "signifies": "Vitality, and a check on the birth time",
+        "sign": "Pisces",
+        "sign_idx": 11,
+        "house": 1,
+        "lord": "Jupiter",
+        "sign_degree": "16° 5′ 9″",
+        "nakshatra": "Uttara Bhadrapada 4"
+      },
+      {
+        "key": "UL",
+        "name": "Upapada Lagna",
+        "abbr": "UL",
+        "signifies": "Marriage and spouse",
+        "sign": "Libra",
+        "sign_idx": 6,
+        "house": 8,
+        "lord": "Venus"
+      },
+      {
+        "key": "KL",
+        "name": "Karakamsa Lagna",
+        "abbr": "KL",
+        "signifies": "Spiritual inclination, dharma, the soul's path",
+        "sign": "Libra",
+        "sign_idx": 6,
+        "house": 8,
+        "lord": "Venus",
+        "sign_degree": "17° 11′ 15″",
+        "nakshatra": "Swati 4",
+        "atmakaraka": "Saturn"
+      }
+    ],
+    "karakas": {
+      "seven_with_rahu": {
+        "karakas": {
+          "Atmakaraka": "Saturn",
+          "Amatyakaraka": "Sun",
+          "Bhratrikaraka": "Mars",
+          "Matrukaraka": "Venus",
+          "Putrakaraka": "Jupiter",
+          "Gnatikaraka": "Rahu",
+          "Dharakaraka": "Mercury"
+        },
+        "ranking": [
+          [
+            "Saturn",
+            21.909714502968654
+          ],
+          [
+            "Sun",
+            16.859918091419047
+          ],
+          [
+            "Mars",
+            16.11811708609352
+          ],
+          [
+            "Venus",
+            12.529880813221041
+          ],
+          [
+            "Jupiter",
+            11.458852192934486
+          ],
+          [
+            "Moon",
+            6.465294897251965
+          ],
+          [
+            "Rahu",
+            5.273586161795549
+          ],
+          [
+            "Mercury",
+            2.014416152303454
+          ]
+        ],
+        "karakamsha": {
+          "atmakaraka": "Saturn",
+          "sign": "Libra",
+          "sign_idx": 6
+        }
+      },
+      "seven_without_rahu": {
+        "karakas": {
+          "Atmakaraka": "Saturn",
+          "Amatyakaraka": "Sun",
+          "Bhratrikaraka": "Mars",
+          "Matrukaraka": "Venus",
+          "Putrakaraka": "Jupiter",
+          "Gnatikaraka": "Moon",
+          "Dharakaraka": "Mercury"
+        },
+        "ranking": [
+          [
+            "Saturn",
+            21.909714502968654
+          ],
+          [
+            "Sun",
+            16.859918091419047
+          ],
+          [
+            "Mars",
+            16.11811708609352
+          ],
+          [
+            "Venus",
+            12.529880813221041
+          ],
+          [
+            "Jupiter",
+            11.458852192934486
+          ],
+          [
+            "Moon",
+            6.465294897251965
+          ],
+          [
+            "Mercury",
+            2.014416152303454
+          ]
+        ],
+        "karakamsha": {
+          "atmakaraka": "Saturn",
+          "sign": "Libra",
+          "sign_idx": 6
+        }
+      },
+      "eight_with_rahu": {
+        "karakas": {
+          "Atmakaraka": "Saturn",
+          "Amatyakaraka": "Sun",
+          "Bhratrikaraka": "Mars",
+          "Matrukaraka": "Venus",
+          "Putrakaraka": "Jupiter",
+          "Pitrukaraka": "Moon",
+          "Gnatikaraka": "Rahu",
+          "Dharakaraka": "Mercury"
+        },
+        "ranking": [
+          [
+            "Saturn",
+            21.909714502968654
+          ],
+          [
+            "Sun",
+            16.859918091419047
+          ],
+          [
+            "Mars",
+            16.11811708609352
+          ],
+          [
+            "Venus",
+            12.529880813221041
+          ],
+          [
+            "Jupiter",
+            11.458852192934486
+          ],
+          [
+            "Moon",
+            6.465294897251965
+          ],
+          [
+            "Rahu",
+            5.273586161795549
+          ],
+          [
+            "Mercury",
+            2.014416152303454
+          ]
+        ],
+        "karakamsha": {
+          "atmakaraka": "Saturn",
+          "sign": "Libra",
+          "sign_idx": 6
+        }
+      }
+    },
+    "vimshottari": {
+      "mahadasha": {
+        "lord": "Saturn",
+        "start": "09-February-2024 14:44",
+        "end": "09-February-2043 08:44"
+      },
+      "antardasha": {
+        "lord": "Saturn",
+        "start": "09-February-2024 14:44",
+        "end": "12-February-2027 09:47"
+      },
+      "pratyantardasha": {
+        "lord": "Jupiter",
+        "start": "18-September-2026 21:39",
+        "end": "12-February-2027 09:47"
+      }
+    },
+    "dasha_tara": {
+      "Ketu": {
+        "number": 5,
+        "name": "Pratyak",
+        "possibility": "Opposition, delays and obstruction."
+      },
+      "Venus": {
+        "number": 9,
+        "name": "Param Mitra",
+        "possibility": "Strong support and major favourable results."
+      },
+      "Sun": {
+        "number": 7,
+        "name": "Naidhana",
+        "possibility": "Loss, endings and depletion."
+      },
+      "Moon": {
+        "number": 1,
+        "name": "Janma",
+        "possibility": "Personal and mental strain, heightened sensitivity."
+      },
+      "Mars": {
+        "number": 4,
+        "name": "Kshema",
+        "possibility": "Welfare, protection and stability."
+      },
+      "Rahu": {
+        "number": 1,
+        "name": "Janma",
+        "possibility": "Personal and mental strain, heightened sensitivity."
+      },
+      "Jupiter": {
+        "number": 2,
+        "name": "Sampat",
+        "possibility": "Wealth, financial gains and prosperity."
+      },
+      "Saturn": {
+        "number": 7,
+        "name": "Naidhana",
+        "possibility": "Loss, endings and depletion."
+      },
+      "Mercury": {
+        "number": 8,
+        "name": "Mitra",
+        "possibility": "Support, help and favourable circumstances."
+      }
+    },
+    "ashtakavarga": {
+      "signs": [
+        "Aries",
+        "Taurus",
+        "Gemini",
+        "Cancer",
+        "Leo",
+        "Virgo",
+        "Libra",
+        "Scorpio",
+        "Sagittarius",
+        "Capricorn",
+        "Aquarius",
+        "Pisces"
+      ],
+      "lagna_sign_idx": 11,
+      "bhinnashtakavarga": {
+        "Sun": [
+          2,
+          3,
+          6,
+          5,
+          4,
+          4,
+          4,
+          4,
+          7,
+          3,
+          3,
+          3
+        ],
+        "Moon": [
+          6,
+          6,
+          2,
+          5,
+          4,
+          4,
+          4,
+          3,
+          4,
+          4,
+          3,
+          4
+        ],
+        "Mars": [
+          3,
+          5,
+          4,
+          2,
+          4,
+          3,
+          2,
+          4,
+          5,
+          1,
+          2,
+          4
+        ],
+        "Mercury": [
+          4,
+          6,
+          4,
+          3,
+          5,
+          5,
+          4,
+          6,
+          5,
+          5,
+          2,
+          5
+        ],
+        "Jupiter": [
+          4,
+          4,
+          7,
+          3,
+          5,
+          6,
+          4,
+          5,
+          5,
+          4,
+          5,
+          4
+        ],
+        "Venus": [
+          6,
+          4,
+          3,
+          4,
+          2,
+          5,
+          7,
+          4,
+          1,
+          5,
+          4,
+          7
+        ],
+        "Saturn": [
+          4,
+          3,
+          4,
+          2,
+          3,
+          3,
+          5,
+          3,
+          5,
+          3,
+          1,
+          3
+        ],
+        "Lagna": [
+          5,
+          4,
+          2,
+          2,
+          4,
+          5,
+          4,
+          5,
+          4,
+          5,
+          5,
+          4
+        ]
+      },
+      "prastarakavarga": {
+        "Sun": {
+          "Sun": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "Moon": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "Mars": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "Mercury": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "Jupiter": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "Venus": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "Saturn": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "Lagna": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        "Moon": {
+          "Sun": [
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "Moon": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "Mars": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "Mercury": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          "Jupiter": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "Venus": [
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "Saturn": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "Lagna": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        "Mars": {
+          "Sun": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "Moon": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "Mars": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "Mercury": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "Jupiter": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "Venus": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "Saturn": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "Lagna": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        "Mercury": {
+          "Sun": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "Moon": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "Mars": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "Mercury": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "Jupiter": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "Venus": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          "Saturn": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "Lagna": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        "Jupiter": {
+          "Sun": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "Moon": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "Mars": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "Mercury": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "Jupiter": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "Venus": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "Saturn": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "Lagna": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        "Venus": {
+          "Sun": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "Moon": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "Mars": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "Mercury": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "Jupiter": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "Venus": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          "Saturn": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "Lagna": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        "Saturn": {
+          "Sun": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "Moon": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "Mars": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "Mercury": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "Jupiter": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "Venus": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "Saturn": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "Lagna": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        "Lagna": {
+          "Sun": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "Moon": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "Mars": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "Mercury": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "Jupiter": [
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          "Venus": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "Saturn": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          "Lagna": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        }
+      },
+      "sarvashtakavarga": [
+        29,
+        31,
+        30,
+        24,
+        27,
+        30,
+        30,
+        29,
+        32,
+        25,
+        20,
+        30
+      ],
+      "trikona_shodhita": {
+        "Sun": [
+          0,
+          0,
+          3,
+          2,
+          2,
+          1,
+          1,
+          1,
+          5,
+          0,
+          0,
+          0
+        ],
+        "Moon": [
+          2,
+          2,
+          0,
+          2,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "Mars": [
+          0,
+          4,
+          2,
+          0,
+          1,
+          2,
+          0,
+          2,
+          2,
+          0,
+          0,
+          2
+        ],
+        "Mercury": [
+          0,
+          1,
+          2,
+          0,
+          1,
+          0,
+          2,
+          3,
+          1,
+          0,
+          0,
+          2
+        ],
+        "Jupiter": [
+          0,
+          0,
+          3,
+          0,
+          1,
+          2,
+          0,
+          2,
+          1,
+          0,
+          1,
+          1
+        ],
+        "Venus": [
+          5,
+          0,
+          0,
+          0,
+          1,
+          1,
+          4,
+          0,
+          0,
+          1,
+          1,
+          3
+        ],
+        "Saturn": [
+          1,
+          0,
+          3,
+          0,
+          0,
+          0,
+          4,
+          1,
+          2,
+          0,
+          0,
+          1
+        ],
+        "Lagna": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          3,
+          0,
+          1,
+          3,
+          2
+        ]
+      },
+      "ekadhipatya_shodhita": {
+        "Sun": [
+          0,
+          0,
+          3,
+          2,
+          2,
+          0,
+          1,
+          1,
+          5,
+          0,
+          0,
+          0
+        ],
+        "Moon": [
+          2,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "Mars": [
+          0,
+          4,
+          2,
+          0,
+          1,
+          0,
+          0,
+          2,
+          2,
+          0,
+          0,
+          2
+        ],
+        "Mercury": [
+          0,
+          1,
+          2,
+          0,
+          1,
+          0,
+          1,
+          3,
+          1,
+          0,
+          0,
+          2
+        ],
+        "Jupiter": [
+          0,
+          0,
+          3,
+          0,
+          1,
+          0,
+          0,
+          2,
+          1,
+          0,
+          1,
+          1
+        ],
+        "Venus": [
+          5,
+          0,
+          0,
+          0,
+          1,
+          1,
+          4,
+          0,
+          0,
+          1,
+          1,
+          3
+        ],
+        "Saturn": [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          4,
+          1,
+          2,
+          0,
+          0,
+          1
+        ],
+        "Lagna": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          3,
+          0,
+          1,
+          3,
+          2
+        ]
+      },
+      "shodhya_pinda": {
+        "Sun": {
+          "rasi_pinda": 112,
+          "graha_pinda": 88,
+          "shodhya_pinda": 200
+        },
+        "Moon": {
+          "rasi_pinda": 45,
+          "graha_pinda": 5,
+          "shodhya_pinda": 50
+        },
+        "Mars": {
+          "rasi_pinda": 124,
+          "graha_pinda": 56,
+          "shodhya_pinda": 180
+        },
+        "Mercury": {
+          "rasi_pinda": 100,
+          "graha_pinda": 54,
+          "shodhya_pinda": 154
+        },
+        "Jupiter": {
+          "rasi_pinda": 82,
+          "graha_pinda": 61,
+          "shodhya_pinda": 143
+        },
+        "Venus": {
+          "rasi_pinda": 131,
+          "graha_pinda": 17,
+          "shodhya_pinda": 148
+        },
+        "Saturn": {
+          "rasi_pinda": 90,
+          "graha_pinda": 58,
+          "shodhya_pinda": 148
+        },
+        "Lagna": {
+          "rasi_pinda": 106,
+          "graha_pinda": 51,
+          "shodhya_pinda": 157
+        }
+      }
+    }
+  },
+  "current_transits": {
+    "planets": [
+      {
+        "planet": "Sun",
+        "house": 9,
+        "sign": "Scorpio",
+        "sign_degree": "20° 13′ 27″",
+        "nakshatra_pada": "Jyeshtha 2",
+        "mrityu_bhaga": {
+          "in_mrityu_bhaga": false,
+          "mrityu_degree": 17,
+          "orb": 3.22
+        },
+        "motion": "Direct",
+        "dignity": "Great Friend",
+        "combust": false,
+        "aspected_by": "Mars, Ketu"
+      },
+      {
+        "planet": "Moon",
+        "house": 8,
+        "sign": "Libra",
+        "sign_degree": "23° 3′ 30″",
+        "nakshatra_pada": "Vishakha 1",
+        "mrityu_bhaga": {
+          "in_mrityu_bhaga": false,
+          "mrityu_degree": 26,
+          "orb": -2.94
+        },
+        "motion": "Direct",
+        "dignity": "Enemy",
+        "combust": false
+      },
+      {
+        "planet": "Mars",
+        "house": 6,
+        "sign": "Leo",
+        "sign_degree": "9° 40′ 37″",
+        "nakshatra_pada": "Magha 3",
+        "mrityu_bhaga": {
+          "in_mrityu_bhaga": false,
+          "mrityu_degree": 29,
+          "orb": -19.32
+        },
+        "motion": "Direct",
+        "dignity": "Great Friend",
+        "combust": false
+      },
+      {
+        "planet": "Mercury",
+        "house": 9,
+        "sign": "Scorpio",
+        "sign_degree": "6° 6′ 52″",
+        "nakshatra_pada": "Anuradha 1",
+        "mrityu_bhaga": {
+          "in_mrityu_bhaga": false,
+          "mrityu_degree": 10,
+          "orb": -3.89
+        },
+        "motion": "Direct",
+        "dignity": "Friend",
+        "combust": false,
+        "aspected_by": "Mars, Ketu"
+      },
+      {
+        "planet": "Jupiter",
+        "house": 6,
+        "sign": "Leo",
+        "sign_degree": "2° 43′ 15″",
+        "nakshatra_pada": "Magha 1",
+        "mrityu_bhaga": {
+          "in_mrityu_bhaga": false,
+          "mrityu_degree": 6,
+          "orb": -3.28
+        },
+        "motion": "Direct",
+        "dignity": "Great Friend",
+        "combust": false
+      },
+      {
+        "planet": "Venus",
+        "house": 8,
+        "sign": "Libra",
+        "sign_degree": "7° 14′ 46″",
+        "nakshatra_pada": "Swati 1",
+        "mrityu_bhaga": {
+          "in_mrityu_bhaga": false,
+          "mrityu_degree": 4,
+          "orb": 3.25
+        },
+        "motion": "Direct",
+        "dignity": "Moolatrikona",
+        "combust": false
+      },
+      {
+        "planet": "Saturn",
+        "house": 1,
+        "sign": "Pisces",
+        "sign_degree": "13° 42′ 47″",
+        "nakshatra_pada": "Uttara Bhadrapada 4",
+        "mrityu_bhaga": {
+          "in_mrityu_bhaga": false,
+          "mrityu_degree": 15,
+          "orb": -1.29
+        },
+        "motion": "Retrograde",
+        "dignity": "Enemy",
+        "combust": false,
+        "aspected_by": "Mars, Ketu"
+      },
+      {
+        "planet": "Rahu",
+        "house": 11,
+        "sign": "Capricorn",
+        "sign_degree": "29° 57′ 12″",
+        "nakshatra_pada": "Dhanishta 2",
+        "mrityu_bhaga": {
+          "in_mrityu_bhaga": false,
+          "mrityu_degree": 20,
+          "orb": 9.95
+        },
+        "motion": "Retrograde",
+        "dignity": "Friend",
+        "combust": false,
+        "aspected_by": "Ketu"
+      },
+      {
+        "planet": "Ketu",
+        "house": 5,
+        "sign": "Cancer",
+        "sign_degree": "29° 57′ 12″",
+        "nakshatra_pada": "Ashlesha 4",
+        "mrityu_bhaga": {
+          "in_mrityu_bhaga": false,
+          "mrityu_degree": 10,
+          "orb": 19.95
+        },
+        "motion": "Retrograde",
+        "dignity": "Friend",
+        "combust": false,
+        "aspected_by": "Rahu"
+      },
+      {
+        "planet": "Gulika",
+        "house": 5,
+        "sign": "Cancer",
+        "sign_degree": "6° 38′ 25″",
+        "nakshatra_pada": "Pushya 1",
+        "motion": "Stationary",
+        "combust": false,
+        "aspected_by": "Rahu"
+      }
+    ],
+    "outer_planets": [
+      {
+        "planet": "Uranus",
+        "house": 3,
+        "sign": "Taurus",
+        "sign_degree": "8° 59′ 46″",
+        "motion": "Retrograde",
+        "d9_house": 12,
+        "d10_house": 3
+      },
+      {
+        "planet": "Neptune",
+        "house": 1,
+        "sign": "Pisces",
+        "sign_degree": "7° 23′ 19″",
+        "motion": "Retrograde",
+        "d9_house": 6,
+        "d10_house": 1
+      },
+      {
+        "planet": "Pluto",
+        "house": 11,
+        "sign": "Capricorn",
+        "sign_degree": "9° 26′ 36″",
+        "motion": "Direct",
+        "d9_house": 12,
+        "d10_house": 12
+      }
+    ],
+    "panchanga": {
+      "Vara": "Sunday",
+      "Tithi": "Trayodashi (Krishna)",
+      "Nakshatra": "Vishakha",
+      "Yoga": "Atiganda",
+      "Karana": "Vanija (Movable)"
+    },
+    "computed_at_utc": "2026-12-06T14:06:50+00:00",
+    "houses_from": "natal lagna Pisces 13° 55′ 22″"
+  }
+}
